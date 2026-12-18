@@ -1,0 +1,29 @@
+ARTZ POST HUB | Cara guna pada Windows
+
+1. Klik kanan Artz-Post-Hub.zip dan pilih Extract All.
+2. Buka folder Artz-Post-Hub. Klik dua kali index.html untuk buka dalam Chrome atau Edge.
+   Simpan index.html, style.css dan app.js dalam folder yang sama. Tak perlu npm atau installer.
+3. Isi caption dan hashtag, pilih media untuk preview, kemudian pilih platform.
+4. Di bahagian preview, pilih destinasi. Tekan Salin caption + hashtag > Buka platform.
+   Semak akaun yang aktif, upload video/gambar sendiri, paste caption dan tekan Post di platform.
+5. Gunakan “Tambah atau ubah platform custom” untuk tambah nama akaun lain.
+   Dalam preview, pilih nama tersebut dan tetapkan alamatnya di “Tukar link untuk platform ini”.
+
+Fail dan draf
+- index.html: struktur halaman. style.css: rupa. app.js: draf, pilihan platform, preview, copy dan eksport JSON.
+- Draf teks dan tetapan disimpan dalam pelayar yang sama. Fail gambar/video tidak disalin ke dalam draf.
+- Eksport JSON menyimpan caption dan destinasi serta nama fail media, bukan fail media itu sendiri.
+- Link pintas lalai membuka laman platform; tidak semestinya membuka composer atau memilih akaun.
+- Jika fungsi salin disekat pelayar, pilih dan salin teks daripada preview dengan Ctrl+C.
+
+Untuk langkah seterusnya: post automatik
+- Versi ini berfungsi sebagai alat draf + buka platform. Ia tidak menghubungkan akaun atau publish automatik.
+- Untuk auto-post sebenar perlu API rasmi yang menyokong jenis akaun, login OAuth, pelayan untuk simpan token,
+  baris gilir penerbitan, dan status berasingan untuk setiap destinasi. Jangan letak token dalam HTML/JS.
+- Facebook Personal 1 kekal manual. TikTok Direct Post tidak membenarkan utiliti persendirian yang hanya
+  menghantar ke akaun sendiri/pasukan. Gunakan composer asal untuk langkah akhir.
+- Untuk post affiliate, pastikan produk ditag/ditambah melalui composer sendiri jika akaun layak dan
+  gunakan label disclosure yang sesuai. Hashtag sahaja tidak memautkan SKU.
+
+Rujukan TikTok: https://developers.tiktok.com/docs/en/content-sharing-guidelines
+
