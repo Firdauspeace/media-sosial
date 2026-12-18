@@ -27,3 +27,9 @@ Untuk langkah seterusnya: post automatik
 
 Rujukan TikTok: https://developers.tiktok.com/docs/en/content-sharing-guidelines
 
+Log masuk akaun
+- Butang "Log masuk akaun" membuka halaman log masuk platform. Log masuk dibuat di laman platform sendiri;
+  Post Hub tidak menyimpan kata laluan atau token.
+- Pelayar akan ingat log masuk anda. Untuk akaun berbeza pada platform yang sama (contoh Facebook Personal 1 dan 2),
+  guna profil Chrome berasingan untuk setiap akaun dan log masuk sekali sahaja dalam profil itu.
+- Platform tanpa link log masuk khas (Bluesky, Mastodon, Telegram, WhatsApp, Lemon8, WeChat, custom) membuka link platform biasa.
