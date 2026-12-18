@@ -33,3 +33,9 @@ Log masuk akaun
 - Pelayar akan ingat log masuk anda. Untuk akaun berbeza pada platform yang sama (contoh Facebook Personal 1 dan 2),
   guna profil Chrome berasingan untuk setiap akaun dan log masuk sekali sahaja dalam profil itu.
 - Platform tanpa link log masuk khas (Bluesky, Mastodon, Telegram, WhatsApp, Lemon8, WeChat, custom) membuka link platform biasa.
+
+Versi exe (ArtzPostHub.exe)
+- Klik dua kali ArtzPostHub.exe. App terbuka dalam tetingkap Chrome atau Edge sendiri. Tutup tetingkap untuk keluar.
+- Exe guna profil pelayar khas (%LOCALAPPDATA%\ArtzPostHub\profil). Log masuk akaun dalam tetingkap ini akan kekal.
+- Windows mungkin tunjuk amaran SmartScreen kerana exe tidak ditandatangani: klik More info > Run anyway.
+- Bina semula selepas ubah fail: GOOS=windows GOARCH=amd64 go build -trimpath -ldflags "-s -w -H=windowsgui" -o ArtzPostHub.exe .
