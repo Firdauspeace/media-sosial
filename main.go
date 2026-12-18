@@ -17,7 +17,7 @@ import (
 	"time"
 )
 
-//go:embed index.html style.css app.js
+//go:embed index.html style.css app.js icon.png
 var assets embed.FS
 
 // Port tetap supaya draf dalam localStorage (terikat pada alamat) kekal antara sesi.
@@ -32,6 +32,7 @@ var types = map[string]string{
 	"index.html": "text/html; charset=utf-8",
 	"style.css":  "text/css; charset=utf-8",
 	"app.js":     "text/javascript; charset=utf-8",
+	"icon.png":   "image/png",
 }
 
 func handler() http.Handler {
